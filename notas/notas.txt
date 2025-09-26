@@ -1,0 +1,3 @@
+vamos a iniciar con  el  modulo de eventos 
+vamos a instalar   para validaciones 
+npm i --save class-validator class-transformer
