@@ -21,6 +21,13 @@ export class Evento {
     fecha : Date;
 
 
+     @Column({ default: false })
+  publicado: boolean;
+
+
+
+
+
 
 
 
